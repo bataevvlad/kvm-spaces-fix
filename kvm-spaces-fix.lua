@@ -30,7 +30,7 @@ M.config = {
   -- (bundle id exact, or a case-insensitive part of the app's path).
   bundleIDs = { "Qisda.DDPM" },                    -- Dell Display and Peripheral Manager
   pathKeywords = { "ddpm", "qisda", "deskflow", "synergy", "barrier", "input-leap",
-                   "inputleap", "sharemouse" },
+                   "inputleap", "sharemouse", "rustdesk", "sunshine", "teamviewer" },
   fixArrows = true,       -- ⌃← ⌃→ (switch desktop), ⌃↑ (Mission Control), ⌃↓ (App Exposé)
   fixNumbers = true,      -- ⌃1 … ⌃9 (go to desktop N; turn them on in System Settings first)
   logPath = os.getenv("HOME") .. "/Library/Logs/kvm-spaces-fix.log",

@@ -50,8 +50,9 @@ This repo fixes it from the outside, for KVM apps you cannot change.
 |---|---|---|---|
 | Dell DDPM 2.3.0.2004 Network KVM | 26.5 (controlled Mac) | ✅ works | not tested yet |
 
-Deskflow, Synergy, Barrier, Input Leap and ShareMouse are recognized by name.
-**None of them has been tested.** If you try one, please open an issue with the
+Deskflow, Synergy, Barrier, Input Leap, ShareMouse, and the remote-desktop
+hosts RustDesk, Sunshine and TeamViewer are recognized by name. They have the same
+reported symptom, but **none of them has been tested with this fix yet**. If you try one, please open an issue with the
 result.
 
 ## Install
